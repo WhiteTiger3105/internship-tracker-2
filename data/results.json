@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T15:49:57.634121+00:00",
-  "total_found": 39,
+  "generated_at": "2026-11-28T14:44:53.824599+00:00",
+  "total_found": 38,
   "results": [
     {
       "firma": "Schoenherr",
@@ -45,15 +45,6 @@
       "text": "Attorney – Junior – Real Estate or Competition",
       "link": "https://www.schoenherr.eu/careers/job-openings/attorney-junior-real-estate-or-competition",
       "priority": true,
-      "qualifications_detected": []
-    },
-    {
-      "firma": "Bondoc & Asociatii",
-      "regiune": "Bucuresti",
-      "sursa_url": "https://www.bondoc-asociatii.ro/careers/",
-      "text": "BONDOC Èi ASOCIAÈII Â is looking for junior lawyers Â to join ourÂ Banking & Finance , Information Technology & Communications, Litigation and Mining practices.",
-      "link": "https://bondoc-asociatii.ro/",
-      "priority": false,
       "qualifications_detected": []
     },
     {
@@ -338,7 +329,7 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "395 locuri de munca cautare stagiu+avocat",
+      "text": "387 locuri de munca cautare stagiu+avocat",
       "link": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
       "priority": false,
       "qualifications_detected": []
