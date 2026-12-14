@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T20:36:55.427176+00:00",
-  "total_found": 39,
+  "generated_at": "2026-12-14T23:54:17.804735+00:00",
+  "total_found": 46,
   "results": [
     {
       "firma": "Schoenherr",
@@ -45,6 +45,33 @@
       "text": "Attorney – Junior – Real Estate or Competition",
       "link": "https://www.schoenherr.eu/careers/job-openings/attorney-junior-real-estate-or-competition",
       "priority": true,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "BestJobs - avocatura",
+      "regiune": "General",
+      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
+      "text": "Jurist/avocat stagiar Angajator confidențial Jurist/avocat stagiar Iași, România · La sediu Fii printre primii aplicanți Potrivire Aplică Întreabă",
+      "link": "https://www.bestjobs.eu/loc-de-munca/jurist-avocat-stagiar-1",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "BestJobs - avocatura",
+      "regiune": "General",
+      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
+      "text": "Jurist/avocat stagiar",
+      "link": "https://www.bestjobs.eu/loc-de-munca/jurist-avocat-stagiar-1",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "BestJobs - avocatura",
+      "regiune": "General",
+      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
+      "text": "Angajator confidențial Jurist/avocat stagiar Iași, România · La sediu Fii printre primii aplicanți",
+      "link": "https://www.bestjobs.eu/ro/locuri-de-munca-in-iasi-romania",
+      "priority": false,
       "qualifications_detected": []
     },
     {
@@ -338,8 +365,44 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "371 locuri de munca cautare stagiu+avocat",
+      "text": "379 locuri de munca cautare stagiu+avocat",
       "link": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "eJobs - stagiu avocat",
+      "regiune": "General",
+      "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "text": "14 Dec. 2026 Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București Aplică rapid",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "eJobs - stagiu avocat",
+      "regiune": "General",
+      "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "text": "14 Dec. 2026 Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "eJobs - stagiu avocat",
+      "regiune": "General",
+      "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "text": "Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "eJobs - stagiu avocat",
+      "regiune": "General",
+      "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "text": "Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
       "priority": false,
       "qualifications_detected": []
     },
