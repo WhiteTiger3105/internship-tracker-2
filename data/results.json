@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T13:11:36.484674+00:00",
-  "total_found": 40,
+  "generated_at": "2026-12-23T12:52:59.717643+00:00",
+  "total_found": 44,
   "results": [
     {
       "firma": "Schoenherr",
       "regiune": "Bucuresti",
       "sursa_url": "https://www.schoenherr.eu/careers/",
-      "text": "(Austria, Austria) all Austria czech republic hungary slovakia türkiye poland country all position all Anwält:in im Bereich Banking, Finance & Capital Markets Junior Buchhalter:in (m|f|x) Junior Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x) Junior Reporting Analyst (m|f|x) Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x) Rechtsanwaltsanwärter:in – Arbeitsrecht (m|f|x) Rechtsanwaltsanwärter:in Banking, Finance & Capital Markets (m|f|x) Schönherr Summer Associate Programme 202",
+      "text": "(Austria, Austria) all Austria czech republic hungary slovakia türkiye poland country all position all (Junior) Buchhalter:in (m|f|x) Anwält:in im Bereich Banking, Finance & Capital Markets Junior Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x) Junior Reporting Analyst (m|f|x) Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x) Schönherr Summer Associate Programme 2027 | Linz Senior Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in Student (m|f|x) Dispute Resolution - Internati",
       "link": "https://www.schoenherr.eu/careers/",
       "priority": true,
       "qualifications_detected": []
@@ -15,7 +15,7 @@
       "firma": "Schoenherr",
       "regiune": "Bucuresti",
       "sursa_url": "https://www.schoenherr.eu/careers/",
-      "text": "position all Anwält:in im Bereich Banking, Finance & Capital Markets Junior Buchhalter:in (m|f|x) Junior Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x) Junior Reporting Analyst (m|f|x) Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x) Rechtsanwaltsanwärter:in – Arbeitsrecht (m|f|x) Rechtsanwaltsanwärter:in Banking, Finance & Capital Markets (m|f|x) Schönherr Summer Associate Programme 2027 | Linz Senior Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in Student (m|f|x) Disput",
+      "text": "position all (Junior) Buchhalter:in (m|f|x) Anwält:in im Bereich Banking, Finance & Capital Markets Junior Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x) Junior Reporting Analyst (m|f|x) Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in Rechtsanwaltsanwärter:in - Dispute Resolution | International Arbitration (m|f|x) Schönherr Summer Associate Programme 2027 | Linz Senior Legal Assistant (m|f|x) - Rechtsanwaltsassistent:in Student (m|f|x) Dispute Resolution - International Arbitration We are hiring Legal Assistant (m|f|x) Attorney – Junior – Real Estate or ",
       "link": "https://www.schoenherr.eu/careers/",
       "priority": true,
       "qualifications_detected": []
@@ -45,6 +45,42 @@
       "text": "Attorney – Junior – Real Estate or Competition",
       "link": "https://www.schoenherr.eu/careers/job-openings/attorney-junior-real-estate-or-competition",
       "priority": true,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "BestJobs - avocatura",
+      "regiune": "General",
+      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
+      "text": "Jurist/avocat stagiar Angajator confidențial Jurist/avocat stagiar ~1.435 – 1.590 € net / lună (estimare) Iași, România · La sediu Aplică Sună Sună Potrivire Întreabă",
+      "link": "https://www.bestjobs.eu/loc-de-munca/jurist-avocat-stagiar-1",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "BestJobs - avocatura",
+      "regiune": "General",
+      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
+      "text": "Jurist/avocat stagiar",
+      "link": "https://www.bestjobs.eu/loc-de-munca/jurist-avocat-stagiar-1",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "BestJobs - avocatura",
+      "regiune": "General",
+      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
+      "text": "Angajator confidențial Jurist/avocat stagiar ~1.435 – 1.590 € net / lună (estimare) Iași, România · La sediu",
+      "link": "https://www.bestjobs.eu/ro/locuri-de-munca-in-iasi-romania",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "Bondoc & Asociatii",
+      "regiune": "Bucuresti",
+      "sursa_url": "https://www.bondoc-asociatii.ro/careers/",
+      "text": "BONDOC Èi ASOCIAÈII Â is looking for junior lawyers Â to join ourÂ Banking & Finance , Information Technology & Communications, Litigation and Mining practices.",
+      "link": "https://bondoc-asociatii.ro/",
+      "priority": false,
       "qualifications_detected": []
     },
     {
@@ -134,7 +170,7 @@
       "firma": "Schoenherr",
       "regiune": "Bucuresti",
       "sursa_url": "https://www.schoenherr.eu/careers/",
-      "text": "Junior Buchhalter:in (m|f|x) location Austria| Vienna Finance, Accounting & Controlling Full-time employee apply now",
+      "text": "(Junior) Buchhalter:in (m|f|x) location Austria| Vienna Finance, Accounting & Controlling Full-time employee apply now",
       "link": "https://schoenherr.onlyfy.jobs/job/1ggd3c5mslc90ze0kani4e6rjtq2pw",
       "priority": false,
       "qualifications_detected": []
@@ -143,7 +179,7 @@
       "firma": "Schoenherr",
       "regiune": "Bucuresti",
       "sursa_url": "https://www.schoenherr.eu/careers/",
-      "text": "Junior Buchhalter:in (m|f|x) location Austria| Vienna Finance, Accounting & Controlling Full-time employee",
+      "text": "(Junior) Buchhalter:in (m|f|x) location Austria| Vienna Finance, Accounting & Controlling Full-time employee",
       "link": "https://schoenherr.onlyfy.jobs/job/1ggd3c5mslc90ze0kani4e6rjtq2pw",
       "priority": false,
       "qualifications_detected": []
@@ -152,7 +188,7 @@
       "firma": "Schoenherr",
       "regiune": "Bucuresti",
       "sursa_url": "https://www.schoenherr.eu/careers/",
-      "text": "Junior Buchhalter:in (m|f|x)",
+      "text": "(Junior) Buchhalter:in (m|f|x)",
       "link": "https://schoenherr.onlyfy.jobs/job/1ggd3c5mslc90ze0kani4e6rjtq2pw",
       "priority": false,
       "qualifications_detected": []
