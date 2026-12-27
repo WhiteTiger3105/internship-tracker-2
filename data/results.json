@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:07:08.177541+00:00",
+  "generated_at": "2026-12-27T12:21:26.985805+00:00",
   "total_found": 46,
   "results": [
     {
@@ -383,7 +383,7 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "292 locuri de munca cautare stagiu+avocat",
+      "text": "284 locuri de munca cautare stagiu+avocat",
       "link": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
       "priority": false,
       "qualifications_detected": []
@@ -410,8 +410,8 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "Stagiar - Administrator Linux GROUPAMA ASIGURARI SA",
-      "link": "https://www.ejobs.ro/user/locuri-de-munca/stagiar-administrator-linux/99275923",
+      "text": "Junior Transport & Customer Support LEDMAX ELECTRONICS",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/junior-transport-customer-support/99287383",
       "priority": false,
       "qualifications_detected": []
     },
@@ -419,8 +419,8 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "Stagiar - Administrator Linux",
-      "link": "https://www.ejobs.ro/user/locuri-de-munca/stagiar-administrator-linux/99275923",
+      "text": "Junior Transport & Customer Support",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/junior-transport-customer-support/99287383",
       "priority": false,
       "qualifications_detected": []
     }
