@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T12:21:26.985805+00:00",
-  "total_found": 46,
+  "generated_at": "2026-12-28T15:06:19.489342+00:00",
+  "total_found": 48,
   "results": [
     {
       "firma": "Schoenherr",
@@ -383,7 +383,7 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "284 locuri de munca cautare stagiu+avocat",
+      "text": "279 locuri de munca cautare stagiu+avocat",
       "link": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
       "priority": false,
       "qualifications_detected": []
@@ -392,7 +392,25 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL",
+      "text": "27 Dec. 2026 Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București Aplică rapid",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "eJobs - stagiu avocat",
+      "regiune": "General",
+      "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "text": "27 Dec. 2026 Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "eJobs - stagiu avocat",
+      "regiune": "General",
+      "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "text": "Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București",
       "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
       "priority": false,
       "qualifications_detected": []
