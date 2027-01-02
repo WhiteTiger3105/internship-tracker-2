@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T14:10:31.524735+00:00",
-  "total_found": 41,
+  "generated_at": "2027-01-02T12:48:19.786524+00:00",
+  "total_found": 37,
   "results": [
     {
       "firma": "Schoenherr",
@@ -45,60 +45,6 @@
       "text": "Attorney – Junior – Real Estate or Competition",
       "link": "https://www.schoenherr.eu/careers/job-openings/attorney-junior-real-estate-or-competition",
       "priority": true,
-      "qualifications_detected": []
-    },
-    {
-      "firma": "BestJobs - avocatura",
-      "regiune": "General",
-      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
-      "text": "Jurist/avocat stagiar Angajator confidențial Jurist/avocat stagiar ~1.455 – 1.605 € net / lună (estimare) Iași, România · La sediu Aplică Sună Sună Potrivire Întreabă",
-      "link": "https://www.bestjobs.eu/loc-de-munca/jurist-avocat-stagiar-1",
-      "priority": false,
-      "qualifications_detected": []
-    },
-    {
-      "firma": "BestJobs - avocatura",
-      "regiune": "General",
-      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
-      "text": "Jurist/avocat stagiar",
-      "link": "https://www.bestjobs.eu/loc-de-munca/jurist-avocat-stagiar-1",
-      "priority": false,
-      "qualifications_detected": []
-    },
-    {
-      "firma": "BestJobs - avocatura",
-      "regiune": "General",
-      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
-      "text": "Angajator confidențial Jurist/avocat stagiar ~1.455 – 1.605 € net / lună (estimare) Iași, România · La sediu",
-      "link": "https://www.bestjobs.eu/ro/locuri-de-munca-in-iasi-romania",
-      "priority": false,
-      "qualifications_detected": []
-    },
-    {
-      "firma": "BestJobs - avocatura",
-      "regiune": "General",
-      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
-      "text": "Junior Lawyer CH Career Hub Junior Lawyer Bucharest, Bucharest, Romania · La sediu Interesat Sună Sună Întreabă",
-      "link": "https://www.bestjobs.eu/loc-de-munca/junior-lawyer-17",
-      "priority": false,
-      "qualifications_detected": []
-    },
-    {
-      "firma": "BestJobs - avocatura",
-      "regiune": "General",
-      "sursa_url": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
-      "text": "CH Career Hub Junior Lawyer Bucharest, Bucharest, Romania · La sediu",
-      "link": "https://www.bestjobs.eu/locuri-de-munca/avocatura",
-      "priority": false,
-      "qualifications_detected": []
-    },
-    {
-      "firma": "Bondoc & Asociatii",
-      "regiune": "Bucuresti",
-      "sursa_url": "https://www.bondoc-asociatii.ro/careers/",
-      "text": "BONDOC Èi ASOCIAÈII Â is looking for junior lawyers Â to join ourÂ Banking & Finance , Information Technology & Communications, Litigation and Mining practices.",
-      "link": "https://bondoc-asociatii.ro/",
-      "priority": false,
       "qualifications_detected": []
     },
     {
@@ -356,7 +302,7 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "279 locuri de munca cautare stagiu+avocat",
+      "text": "260 locuri de munca cautare stagiu+avocat",
       "link": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
       "priority": false,
       "qualifications_detected": []
@@ -365,7 +311,25 @@
       "firma": "eJobs - stagiu avocat",
       "regiune": "General",
       "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
-      "text": "Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL",
+      "text": "2 Ian. 2027 Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București Aplică rapid",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "eJobs - stagiu avocat",
+      "regiune": "General",
+      "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "text": "2 Ian. 2027 Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București",
+      "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
+      "priority": false,
+      "qualifications_detected": []
+    },
+    {
+      "firma": "eJobs - stagiu avocat",
+      "regiune": "General",
+      "sursa_url": "https://www.ejobs.ro/locuri-de-munca/cautare-stagiu+avocat",
+      "text": "Consilier juridic/Avocat Colaborator – ACHIZITII PUBLICE OK CREDO CONS SRL București",
       "link": "https://www.ejobs.ro/user/locuri-de-munca/consilier-juridic-avocat-colaborator-achizitii-publice/99296192",
       "priority": false,
       "qualifications_detected": []
